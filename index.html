@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethan Francis — Junior Web Developer & Network Enthusiast</title>
+<meta name="description" content="Portofolio Ethan Francis, siswa TKJ SMK Kristen Immanuel Pontianak. Junior Web Developer & Network Enthusiast.">
+
+<!-- Tailwind CSS via CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: '#FAF6EF',
+          creamAlt: '#F1EAE0',
+          ink: '#25261F',
+          sage: {
+            DEFAULT: '#6B8F71',
+            light: '#DCE8D8',
+            dark: '#4E6B54',
+          },
+          coral: {
+            DEFAULT: '#F2A488',
+            light: '#FBE3D6',
+          },
+          sky: {
+            DEFAULT: '#9FC0D3',
+            light: '#E4EEF3',
+          },
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['"Inter"', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace'],
+        },
+        borderRadius: {
+          '4xl': '2rem',
+          '5xl': '2.5rem',
+        },
+      },
+    },
+  }
+</script>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-cream text-ink font-body antialiased">
+
+<!-- ============ NOISE / GRAIN OVERLAY ============ -->
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <nav class="max-w-6xl mx-auto px-5 sm:px-8 mt-4">
+    <div id="navInner" class="flex items-center justify-between rounded-full px-5 py-3 transition-all duration-300 border border-transparent">
+      <a href="#top" class="font-display font-bold text-lg tracking-tight flex items-center gap-2">
+        <span class="w-8 h-8 rounded-full bg-sage flex items-center justify-center text-cream text-sm">EF</span>
+        <span>Ethan<span class="text-sage">.</span></span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 font-medium text-sm">
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#proyek" class="nav-link">Proyek</a></li>
+        <li><a href="#keahlian" class="nav-link">Keahlian</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <a href="#kontak" class="hidden md:inline-flex items-center gap-2 bg-ink text-cream text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-sage transition-colors duration-300">
+        Hubungi Saya
+      </a>
+
+      <!-- Mobile toggle -->
+      <button id="menuToggle" aria-label="Buka menu" aria-expanded="false" class="md:hidden relative w-9 h-9 flex flex-col items-center justify-center gap-[5px]">
+        <span class="hamburger-line w-6 h-[2px] bg-ink block transition-all duration-300"></span>
+        <span class="hamburger-line w-6 h-[2px] bg-ink block transition-all duration-300"></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+      <div class="mt-3 rounded-3xl bg-white/90 backdrop-blur-md border border-black/5 shadow-lg p-6 flex flex-col gap-4">
+        <a href="#tentang" class="mobile-link font-medium text-base">Tentang</a>
+        <a href="#proyek" class="mobile-link font-medium text-base">Proyek</a>
+        <a href="#keahlian" class="mobile-link font-medium text-base">Keahlian</a>
+        <a href="#kontak" class="mobile-link font-medium text-base">Kontak</a>
+        <a href="#kontak" class="mobile-link inline-flex justify-center items-center gap-2 bg-ink text-cream text-sm font-semibold px-5 py-3 rounded-full mt-2">
+          Hubungi Saya
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" class="relative pt-40 pb-28 md:pt-48 md:pb-36 px-5 sm:px-8 overflow-hidden">
+
+  <!-- decorative blobs -->
+  <div class="blob blob-sage" aria-hidden="true"></div>
+  <div class="blob blob-coral" aria-hidden="true"></div>
+  <div class="blob blob-sky" aria-hidden="true"></div>
+
+  <!-- network node signature graphic -->
+  <svg class="hero-network hidden lg:block" width="360" height="420" viewBox="0 0 360 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g stroke="#4E6B54" stroke-opacity="0.35" stroke-width="1.5">
+      <path class="net-line" d="M60 60 L180 140" />
+      <path class="net-line" d="M180 140 L300 90" />
+      <path class="net-line" d="M180 140 L150 260" />
+      <path class="net-line" d="M150 260 L280 300" />
+      <path class="net-line" d="M150 260 L60 340" />
+      <path class="net-line" d="M280 300 L250 400" />
+    </g>
+    <g>
+      <circle class="net-node" cx="60" cy="60" r="7" fill="#F2A488"/>
+      <circle class="net-node" cx="180" cy="140" r="9" fill="#6B8F71"/>
+      <circle class="net-node" cx="300" cy="90" r="6" fill="#9FC0D3"/>
+      <circle class="net-node" cx="150" cy="260" r="8" fill="#6B8F71"/>
+      <circle class="net-node" cx="280" cy="300" r="6" fill="#F2A488"/>
+      <circle class="net-node" cx="60" cy="340" r="6" fill="#9FC0D3"/>
+      <circle class="net-node" cx="250" cy="400" r="7" fill="#6B8F71"/>
+    </g>
+    <circle class="net-pulse" r="4" fill="#4E6B54">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M60 60 L180 140 L280 300 L250 400" />
+    </circle>
+  </svg>
+
+  <div class="relative max-w-6xl mx-auto">
+    <p class="reveal font-mono text-xs sm:text-sm tracking-widest uppercase text-sage-dark bg-sage-light inline-block px-4 py-1.5 rounded-full mb-6">
+      Junior Web Developer &amp; Network Enthusiast
+    </p>
+
+    <h1 class="reveal font-display font-bold text-[13vw] leading-[0.95] sm:text-7xl md:text-8xl tracking-tight max-w-4xl">
+      Ethan
+      <br>
+      Francis<span class="text-coral">.</span>
+    </h1>
+
+    <p class="reveal reveal-delay-1 mt-6 text-base sm:text-lg text-ink/70 max-w-xl font-medium">
+      Student at <span class="text-ink font-semibold">SMK Kristen Immanuel Pontianak</span> —
+      jurusan Teknik Komputer dan Jaringan.
+    </p>
+
+    <p class="reveal reveal-delay-2 mt-3 text-xl sm:text-2xl font-display font-medium max-w-2xl leading-snug">
+      "Menggabungkan fondasi <span class="underline-sage">Jaringan Komputer</span> dengan
+      pengembangan <span class="underline-coral">Web Modern</span>."
+    </p>
+
+    <div class="reveal reveal-delay-3 mt-10 flex flex-col sm:flex-row gap-4">
+      <a href="#proyek" class="btn-primary group">
+        Lihat Proyek
+        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+      <a href="https://drive.google.com/drive/folders/1BkcJrwUVWaEL9qGGbno8lTSu10f-UwiC?hl=ID" target="_blank" rel="noopener noreferrer" class="btn-secondary group">
+        Unduh CV (PDF)
+        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+
+    <!-- floating tech chips -->
+    <div class="reveal reveal-delay-3 mt-14 flex flex-wrap gap-3 max-w-lg">
+      <span class="chip-float chip-1">HTML</span>
+      <span class="chip-float chip-2">PHP</span>
+      <span class="chip-float chip-3">Laravel</span>
+      <span class="chip-float chip-4">MySQL</span>
+      <span class="chip-float chip-1">Networking</span>
+      <span class="chip-float chip-2">Figma</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TENTANG SAYA ============ -->
+<section id="tentang" class="relative py-24 md:py-32 px-5 sm:px-8 bg-white">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-16">
+      <span class="eyebrow">Tentang Saya</span>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl mt-3 max-w-2xl">
+        Belajar merakit jaringan, sambil merakit antarmuka.
+      </h2>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-14">
+      <!-- description -->
+      <div class="reveal lg:col-span-2">
+        <p class="text-ink/70 text-lg leading-relaxed">
+          Siswa jurusan <span class="font-semibold text-ink">Teknik Komputer dan Jaringan (TKJ)</span>
+          di SMK Kristen Immanuel Pontianak (2024–Sekarang). Memiliki ketertarikan kuat pada
+          <span class="font-semibold text-ink"> Web Development</span> (HTML, CSS, PHP, Laravel)
+          serta infrastruktur jaringan.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4">
+          <div class="stat-card">
+            <p class="font-display font-bold text-3xl text-sage-dark">2024</p>
+            <p class="text-sm text-ink/60 mt-1">Mulai jenjang TKJ</p>
+          </div>
+          <div class="stat-card">
+            <p class="font-display font-bold text-3xl text-coral">3+</p>
+            <p class="text-sm text-ink/60 mt-1">Proyek dikerjakan</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- timeline -->
+      <div class="reveal reveal-delay-1 lg:col-span-3">
+        <div class="relative pl-10">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot bg-sage"></span>
+            <p class="font-mono text-xs uppercase tracking-widest text-sage-dark">2024 — Sekarang</p>
+            <h3 class="font-display font-semibold text-xl mt-1">Teknik Komputer dan Jaringan</h3>
+            <p class="text-ink/60 mt-1 text-sm sm:text-base">SMK Kristen Immanuel Pontianak. Menekuni jaringan komputer & pengembangan web.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot bg-coral"></span>
+            <p class="font-mono text-xs uppercase tracking-widest text-coral">Oktober 2026</p>
+            <h3 class="font-display font-semibold text-xl mt-1">Uji Kompetensi Keahlian (UKK)</h3>
+            <p class="text-ink/60 mt-1 text-sm sm:text-base">Menempuh ujian praktik sebagai tolok ukur kompetensi jurusan.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot bg-sky"></span>
+            <p class="font-mono text-xs uppercase tracking-widest text-sky">Januari 2027</p>
+            <h3 class="font-display font-semibold text-xl mt-1">Praktik Kerja Lapangan (PKL)</h3>
+            <p class="text-ink/60 mt-1 text-sm sm:text-base">Menerapkan ilmu jaringan & web development langsung di industri.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYEK ============ -->
+<section id="proyek" class="relative py-24 md:py-32 px-5 sm:px-8">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+      <div>
+        <span class="eyebrow">Showcase</span>
+        <h2 class="font-display font-bold text-4xl sm:text-5xl mt-3">Proyek Pilihan</h2>
+      </div>
+      <p class="text-ink/60 max-w-sm">Kumpulan proyek dari bangku sekolah — mulai dari sistem berbasis PHP, desain UI, hingga arsitektur Laravel.</p>
+    </div>
+
+    <!-- filter -->
+    <div class="reveal reveal-delay-1 flex flex-wrap gap-3 mb-10" id="filterGroup">
+      <button class="filter-btn is-active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="php">PHP / MySQL</button>
+      <button class="filter-btn" data-filter="laravel">Laravel</button>
+      <button class="filter-btn" data-filter="design">Desain</button>
+    </div>
+
+    <div id="projectGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal" data-category="php">
+        <div class="project-card-header bg-gradient-to-br from-sage-light to-sky-light">
+          <span class="project-tag">Kelompok</span>
+          <svg viewBox="0 0 48 48" class="w-12 h-12 text-sage-dark/70"><path fill="currentColor" d="M24 4a8 8 0 100 16 8 8 0 000-16zM10 40c0-8 6-13 14-13s14 5 14 13v2H10v-2z" opacity=".9"/></svg>
+        </div>
+        <div class="project-card-body">
+          <h3 class="font-display font-semibold text-xl">Sistem Diskusi Akademik</h3>
+          <p class="text-ink/60 text-sm mt-2 leading-relaxed">Aplikasi reservasi lapangan olahraga online berbasis PHP & MySQL.</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="badge">PHP</span>
+            <span class="badge">MySQL</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JS</span>
+          </div>
+          <a href="https://github.com/J-CNQU/Diskusi-Akademik" target="_blank" rel="noopener noreferrer" class="project-link">
+            Lihat di GitHub
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal reveal-delay-1" data-category="design">
+        <div class="project-card-header bg-gradient-to-br from-coral-light to-sage-light">
+          <span class="project-tag">Desain</span>
+          <svg viewBox="0 0 48 48" class="w-12 h-12 text-coral/80"><path fill="currentColor" d="M24 4c-6 0-8 4-8 8s2 8 8 8 8 4 8 8-2 8-8 8-8-4-8-8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="project-card-body">
+          <h3 class="font-display font-semibold text-xl">Cangkir Senja — "nivier"</h3>
+          <p class="text-ink/60 text-sm mt-2 leading-relaxed">Desain platform belanja khusus perlengkapan olahraga badminton bernama "nivier".</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="badge">Figma</span>
+          </div>
+          <a href="https://www.figma.com/design/jYCBnfkLXqJXK8hEfpY9lG/PKDK-Kel-3?node-id=108-461&t=4W09GtlbCV5jAiga-1" target="_blank" rel="noopener noreferrer" class="project-link">
+            Lihat di Figma
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal reveal-delay-2" data-category="laravel php">
+        <div class="project-card-header bg-gradient-to-br from-sky-light to-coral-light">
+          <span class="project-tag">MVC</span>
+          <svg viewBox="0 0 48 48" class="w-12 h-12 text-sky/90"><rect x="6" y="8" width="36" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 16h36" stroke="currentColor" stroke-width="3"/></svg>
+        </div>
+        <div class="project-card-body">
+          <h3 class="font-display font-semibold text-xl">Sistem Informasi Sekolah v2</h3>
+          <p class="text-ink/60 text-sm mt-2 leading-relaxed">Pengembangan ulang Sistem Sekolah dengan arsitektur MVC Laravel.</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="badge">Laravel</span>
+            <span class="badge">PHP</span>
+            <span class="badge">MySQL</span>
+            <span class="badge">Tailwind</span>
+          </div>
+          <a href="https://github.com/XxproazazxX/Routing-dan-Controller-Sistem-Sekolah-Ethan-" target="_blank" rel="noopener noreferrer" class="project-link">
+            Lihat di GitHub
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <p id="emptyState" class="hidden text-center text-ink/50 mt-12 font-medium">Belum ada proyek pada kategori ini.</p>
+  </div>
+</section>
+
+<!-- ============ KEAHLIAN ============ -->
+<section id="keahlian" class="relative py-24 md:py-32 px-5 sm:px-8 bg-white">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-14">
+      <span class="eyebrow">Keahlian</span>
+      <h2 class="font-display font-bold text-4xl sm:text-5xl mt-3 max-w-2xl">Dua sisi keahlian, satu tujuan.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <div class="reveal skill-card">
+        <div class="w-12 h-12 rounded-2xl bg-sage-light flex items-center justify-center mb-6">
+          <svg class="w-6 h-6 text-sage-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7.5L11 16M16 7.5L13 16M8.5 6h7"/></svg>
+        </div>
+        <h3 class="font-display font-semibold text-2xl">Networking & Hardware</h3>
+        <p class="text-ink/60 mt-2 mb-6 text-sm">Fondasi teknis dari jurusan TKJ.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="badge badge-outline">Network Topology</span>
+          <span class="badge badge-outline">Configuration</span>
+          <span class="badge badge-outline">Hardware Maintenance</span>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1 skill-card">
+        <div class="w-12 h-12 rounded-2xl bg-coral-light flex items-center justify-center mb-6">
+          <svg class="w-6 h-6 text-coral" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 20h5v-1a4 4 0 00-4-4h-1M9 20H4v-1a4 4 0 014-4h1m1-7a3 3 0 100 6 3 3 0 000-6zM17 8a2.5 2.5 0 100 5 2.5 2.5 0 000-5z"/></svg>
+        </div>
+        <h3 class="font-display font-semibold text-2xl">Soft Skills</h3>
+        <p class="text-ink/60 mt-2 mb-6 text-sm">Kemampuan kerja yang menopang kerja teknis.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="badge badge-outline">Leadership</span>
+          <span class="badge badge-outline">Time Management</span>
+          <span class="badge badge-outline">Teamwork</span>
+          <span class="badge badge-outline">Problem Solving</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER / KONTAK ============ -->
+<footer id="kontak" class="relative pt-24 pb-10 px-5 sm:px-8 bg-ink text-cream overflow-hidden">
+  <div class="blob blob-footer" aria-hidden="true"></div>
+
+  <div class="relative max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto">
+      <span class="eyebrow eyebrow-dark">Mari Terhubung</span>
+      <h2 class="font-display font-bold text-4xl sm:text-6xl mt-3 leading-tight">
+        Punya proyek? <br class="hidden sm:block"> Mari kita bicarakan.
+      </h2>
+      <a href="mailto:ethanfrancis2772@gmail.com" class="btn-primary mt-10 inline-flex bg-cream text-ink hover:bg-coral hover:text-ink">
+        Kirim Email
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+
+    <div class="reveal reveal-delay-1 grid sm:grid-cols-3 gap-6 mt-20 text-sm">
+      <div class="footer-info-card">
+        <p class="font-mono text-xs uppercase tracking-widest text-cream/50 mb-2">Email</p>
+        <a href="mailto:ethanfrancis2772@gmail.com" class="footer-link">ethanfrancis2772@gmail.com</a>
+      </div>
+      <div class="footer-info-card">
+        <p class="font-mono text-xs uppercase tracking-widest text-cream/50 mb-2">WhatsApp</p>
+        <a href="https://wa.me/6281349647247" target="_blank" rel="noopener noreferrer" class="footer-link">+62 813 4964 7247</a>
+      </div>
+      <div class="footer-info-card">
+        <p class="font-mono text-xs uppercase tracking-widest text-cream/50 mb-2">Lokasi</p>
+        <p class="footer-link">Kubu Raya / Pontianak, Kalimantan Barat</p>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-cream/10 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <p class="text-cream/50 text-sm">© <span id="year"></span> Ethan Francis. Dibuat dengan niat baik & secangkir kopi.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://www.linkedin.com/in/ethan-francis-2060aa314/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.94 6 2.5 6S0 4.88 0 3.5 1.04 1 2.5 1 4.98 2.12 4.98 3.5zM.24 8.25h4.5V23H.24V8.25zm7.24 0h4.31v2.02h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.86V23h-4.5v-6.9c0-1.64-.03-3.76-2.29-3.76-2.29 0-2.64 1.79-2.64 3.64V23h-4.5V8.25z"/></svg>
+        </a>
+        <a href="https://github.com/XxproazazxX" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.73-1.56-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55A10.5 10.5 0 0023.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
